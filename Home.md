@@ -1,4 +1,4 @@
-# Free Code Notes Wiki
+# Free Code Notes
 
 Welcome to the **Free Code Notes** repository! This project is a comprehensive collection of coding notes and resources, designed to help developers of all levels enhance their skills. The notes are structured using **Logseq**, a powerful tool for managing and referencing your knowledge.
 
