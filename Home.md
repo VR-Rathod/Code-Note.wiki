@@ -13,8 +13,6 @@ Whether you're just starting out or you're an experienced developer, you'll find
    - [Clone the Repository](#clone-the-repository)
    - [Useful Software](#useful-software)
 3. [Contribute](#contribute)
-4. [License](#license)
-5. [Contribution Guidelines](#contribution-guidelines)
 
 ---
 
